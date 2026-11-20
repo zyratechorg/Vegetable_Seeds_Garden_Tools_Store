@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grower's Almanac, Planting Guides &amp; FAQ | Verdant &amp; Forge</title>
+  <meta name="description"
+    content="Master seed germination, soil blocking, organic companion planting, and carbon steel garden tool care with Verdant & Forge's Horticultural Almanac & FAQ.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="shortcut icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER & STICKY NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container">
+      <div class="navbar-inner">
+        <a href="index.html" class="brand-link" aria-label="Verdant & Forge Home">
+          <span class="brand-mark"><i class="bi bi-flower1"></i></span>
+          <span class="brand-text-wrap">
+            <span class="brand-name">Verdant &amp; Forge</span>
+            <span class="brand-tagline">Seeds &amp; Garden Tools</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="desktop-nav">
+            <li><a href="index.html" class="nav-link-item">Home</a></li>
+            <li><a href="home2.html" class="nav-link-item">Home 2</a></li>
+            <li><a href="about.html" class="nav-link-item">About</a></li>
+            <li><a href="products.html" class="nav-link-item">Seeds &amp; Tools</a></li>
+            <li><a href="collections.html" class="nav-link-item">Collections</a></li>
+            <li><a href="resources.html" class="nav-link-item active">Grower's Guide</a></li>
+            <li><a href="contact.html" class="nav-link-item">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="rtl-toggle-btn" aria-label="Toggle Right-to-Left Layout">
+            <i class="bi bi-arrow-left-right"></i> <span>RTL</span>
+          </button>
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle Light/Dark Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <a href="products.html" class="btn-vf btn-vf-terracotta header-cta-btn">
+            <i class="bi bi-basket2-fill"></i> Shop Catalog
+          </a>
+          <button type="button" class="mobile-menu-toggle" id="mobileMenuOpen" aria-label="Open Navigation Menu"
+            aria-expanded="false">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+  <aside class="mobile-nav-panel" id="mobileNavPanel" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-link">
+          <span class="brand-mark"><i class="bi bi-flower1"></i></span>
+          <span class="brand-text-wrap">
+            <span class="brand-name">Verdant &amp; Forge</span>
+            <span class="brand-tagline">Seeds &amp; Garden Tools</span>
+          </span>
+        </a>
+        <button type="button" class="mobile-close-btn" id="mobileMenuClose" aria-label="Close Navigation Menu">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+      <ul class="mobile-nav-links">
+        <li><a href="index.html">Home <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="home2.html">Home 2 (Homestead Edition) <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="about.html">About Our Seed House <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="products.html">Seeds &amp; Tools Catalog <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="collections.html">Seasonal Collections <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="resources.html" class="active">Grower's Guide &amp; FAQ <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="contact.html">Contact &amp; Consult <i class="bi bi-arrow-right-short"></i></a></li>
+      </ul>
+    </div>
+    <div class="pt-3 border-top">
+      <div class="mobile-drawer-toggles">
+        <span class="mobile-drawer-toggles-label">Preferences</span>
+        <div class="mobile-drawer-toggles-actions">
+          <button type="button" class="rtl-toggle-btn" aria-label="Toggle Right-to-Left Layout">
+            <i class="bi bi-arrow-left-right"></i> <span>RTL</span>
+          </button>
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle Light/Dark Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+        </div>
+      </div>
+      <a href="products.html" class="btn-vf btn-vf-terracotta w-100 mb-2">
+        <i class="bi bi-basket2-fill"></i> Shop Seeds &amp; Tools
+      </a>
+      <a href="contact.html" class="btn-vf btn-vf-outline w-100">
+        <i class="bi bi-chat-dots"></i> Ask an Agronomist
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero"
+      style="background-image: url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1800&q=85');">
+      <div class="container">
+        <span class="eyebrow eyebrow-light"><i class="bi bi-journal-bookmark-fill"></i> Field Manual &amp; Forge Care</span>
+        <h1 class="h1-display mb-3">The Grower's Almanac, Guides &amp; FAQ</h1>
+        <p class="mb-0">
+          Practical step-by-step protocols for high-viability seed starting, soil-temperature charts, companion guild planning, and lifetime maintenance of carbon steel tools.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= STEP-BY-STEP SEED STARTING & TOOL PROTOCOL ================= -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 720px;">
+          <span class="eyebrow"><i class="bi bi-diagram-3"></i> Step-By-Step Methodology</span>
+          <h2 class="section-title">The 4-Stage Seed-to-Harvest Protocol</h2>
+          <p>Follow our trial-ground workflow to eliminate damping-off, prevent root-bound transplants, and maximize organic yield per square foot.</p>
+        </div>
+
+        <div class="row g-4 reveal">
+          <div class="col-md-6 col-lg-3">
+            <div class="trust-stat-box">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning text-dark">Step 01</span>
+                <i class="bi bi-thermometer-sun fs-3 text-secondary"></i>
+              </div>
+              <h3 class="h5">Thermal Soil Conditioning</h3>
+              <p class="small mb-0">
+                Hydrate sifted coco-coir, worm castings, and coarse perlite with 75°F water before compressing 2-inch soil blocks. Warm nightshades require a 78°F–82°F bottom heat mat until radical emergence.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="trust-stat-box">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning text-dark">Step 02</span>
+                <i class="bi bi-moisture fs-3 text-secondary"></i>
+              </div>
+              <h3 class="h5">Depth &amp; Mist Irrigation</h3>
+              <p class="small mb-0">
+                Sow seeds at twice their diameter depth. Dust lightly with fine vermiculite to retain surface humidity while allowing oxygen exchange, and water exclusively with a fine-rose brass nozzle.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="trust-stat-box">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning text-dark">Step 03</span>
+                <i class="bi bi-wind fs-3 text-secondary"></i>
+              </div>
+              <h3 class="h5">Cold-Frame Hardening Off</h3>
+              <p class="small mb-0">
+                Ten days prior to your last spring frost, transition seedlings outdoors into a sheltered cold frame—increasing direct UV and breeze exposure by 90 minutes daily to thicken cuticles.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="trust-stat-box">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning text-dark">Step 04</span>
+                <i class="bi bi-flower2 fs-3 text-secondary"></i>
+              </div>
+              <h3 class="h5">Mycorrhizal Transplanting</h3>
+              <p class="small mb-0">
+                Excavate deep transplant holes with a Hori-Hori blade, dust roots with endo-mycorrhizal inoculant, bury tomato stems up to their first true leaves, and mulch with 3 inches of aged leaf mold.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HELPFUL GUIDES & EDUCATIONAL ARTICLES ================= -->
+    <section class="section-padding bg-alt">
+      <div class="container">
+        <div class="row align-items-end justify-content-between mb-5 reveal">
+          <div class="col-lg-7">
+            <span class="eyebrow"><i class="bi bi-book-half"></i> Horticultural Field Notes</span>
+            <h2 class="section-title mb-0">In-Depth Guides From Our Botanists &amp; Blacksmiths</h2>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+            <a href="contact.html" class="btn-vf btn-vf-outline">
+              Submit a Growing Question <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4 reveal">
+          <!-- Article 1 -->
+          <div class="col-lg-4">
+            <article class="vf-card">
+              <div class="vf-card-img-wrap">
+                <span class="card-badge badge-terracotta">Seed Saving Guide</span>
+                <img
+                  src="https://images.unsplash.com/photo-1561136594-7f68413baa99?auto=format&fit=crop&w=800&q=85"
+                  alt="Fermenting and saving heirloom tomato seeds">
+              </div>
+              <div class="vf-card-body">
+                <div class="meta-specs">
+                  <span class="spec-pill"><i class="bi bi-clock"></i> 7 Min Read</span>
+                  <span class="spec-pill">Seed Stewardship</span>
+                </div>
+                <h3>Wet Fermentation: How to Save Heirloom Tomato &amp; Cucumber Seeds</h3>
+                <p class="small flex-grow-1">
+                  Learn the 72-hour natural fermentation process that dissolves germination-inhibiting gel sacs and eliminates seed-borne bacterial canker.
+                </p>
+                <a href="contact.html" class="btn-vf btn-vf-outline btn-sm mt-2">Request Printable PDF Guide <i class="bi bi-download"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 2 -->
+          <div class="col-lg-4">
+            <article class="vf-card">
+              <div class="vf-card-img-wrap">
+                <span class="card-badge">Forge Maintenance</span>
+                <img
+                  src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=800&q=85"
+                  alt="Sharpening high carbon steel garden secateurs with whetstone">
+              </div>
+              <div class="vf-card-body">
+                <div class="meta-specs">
+                  <span class="spec-pill"><i class="bi bi-clock"></i> 5 Min Read</span>
+                  <span class="spec-pill">Tool Care</span>
+                </div>
+                <h3>Whetstones, Camellia Oil &amp; Linseed: Caring for High-Carbon Steel</h3>
+                <p class="small flex-grow-1">
+                  Why non-stainless carbon steel holds a far keener edge—and the 3-minute post-garden ritual that builds a protective dark patina against rust.
+                </p>
+                <a href="contact.html" class="btn-vf btn-vf-outline btn-sm mt-2">Request Printable PDF Guide <i class="bi bi-download"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 3 -->
+          <div class="col-lg-4">
+            <article class="vf-card">
+              <div class="vf-card-img-wrap">
+                <span class="card-badge badge-gold">Soil Ecology</span>
+                <img
+                  src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=800&q=85"
+                  alt="Rich dark no-dig compost and earthworm humus">
+              </div>
+              <div class="vf-card-body">
+                <div class="meta-specs">
+                  <span class="spec-pill"><i class="bi bi-clock"></i> 9 Min Read</span>
+                  <span class="spec-pill">No-Dig Beds</span>
+                </div>
+                <h3>Building No-Dig Raised Beds: Fungal Networks &amp; Companion Guilds</h3>
+                <p class="small flex-grow-1">
+                  How layering cardboard, composted horse manure, and crimson clover cover crops suppresses annual weed seed banks by 85% without tilling.
+                </p>
+                <a href="contact.html" class="btn-vf btn-vf-outline btn-sm mt-2">Request Printable PDF Guide <i class="bi bi-download"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOIL TEMPERATURE & GERMINATION REFERENCE TABLE ================= -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="editorial-split p-4 p-md-5 reveal">
+          <div class="row align-items-center mb-4">
+            <div class="col-lg-8">
+              <span class="eyebrow"><i class="bi bi-table"></i> Quick-Reference Sowing Matrix</span>
+              <h2 class="section-title mb-1">Optimal Soil Temperatures &amp; Planting Depths</h2>
+              <p class="mb-0">Measure soil temperature at a 2-inch depth at 9:00 AM for three consecutive days before direct sowing.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+              <a href="products.html" class="btn-vf btn-vf-primary btn-sm">Shop Listed Seeds <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="table table-bordered align-middle mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>Vegetable Crop</th>
+                  <th>Min. Soil Temp</th>
+                  <th>Optimal Temp</th>
+                  <th>Sowing Depth</th>
+                  <th>Days to Emergence</th>
+                  <th>Companion Ally</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Heirloom Tomatoes</strong></td>
+                  <td>60°F (16°C)</td>
+                  <td>75°F – 85°F</td>
+                  <td>1/4 inch</td>
+                  <td>5 – 8 Days</td>
+                  <td>Genovese Basil &amp; Borage</td>
+                </tr>
+                <tr>
+                  <td><strong>Sweet &amp; Hot Peppers</strong></td>
+                  <td>65°F (18°C)</td>
+                  <td>80°F – 88°F</td>
+                  <td>1/4 inch</td>
+                  <td>8 – 14 Days</td>
+                  <td>Marigold &amp; Sweet Alyssum</td>
+                </tr>
+                <tr>
+                  <td><strong>Carrots &amp; Parsnips</strong></td>
+                  <td>45°F (7°C)</td>
+                  <td>55°F – 75°F</td>
+                  <td>1/8 inch (Surface)</td>
+                  <td>10 – 17 Days</td>
+                  <td>Chives, Leeks &amp; Radish</td>
+                </tr>
+                <tr>
+                  <td><strong>Lacinato Kale &amp; Brassicas</strong></td>
+                  <td>40°F (4°C)</td>
+                  <td>60°F – 75°F</td>
+                  <td>1/2 inch</td>
+                  <td>4 – 7 Days</td>
+                  <td>Nasturtium &amp; Dill</td>
+                </tr>
+                <tr>
+                  <td><strong>Chioggia Beets &amp; Chard</strong></td>
+                  <td>45°F (7°C)</td>
+                  <td>55°F – 78°F</td>
+                  <td>1/2 inch</td>
+                  <td>6 – 10 Days</td>
+                  <td>Bush Beans &amp; Kohlrabi</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTERACTIVE FAQ ACCORDION ================= -->
+    <section class="section-padding bg-alt">
+      <div class="container">
+        <div class="row g-5 reveal">
+          <div class="col-lg-5">
+            <span class="eyebrow"><i class="bi bi-question-circle-fill"></i> Frequently Asked Questions</span>
+            <h2 class="section-title mb-3">Answers From Our Seed Vault &amp; Blacksmith Shop</h2>
+            <p class="mb-4">
+              Have a specific question about hardiness zones, seed dormancy, or re-tempering a forged blade? Browse our most common grower questions or message our specialists directly.
+            </p>
+            <div class="p-4 rounded-4 border" style="background: var(--vf-surface);">
+              <h3 class="h5 mb-2"><i class="bi bi-headset text-warning me-2"></i>Need 1-on-1 Crop Advice?</h3>
+              <p class="small mb-3">Our agronomists answer soil diagnostics, pest management, and tool selection questions Monday through Saturday.</p>
+              <a href="contact.html" class="btn-vf btn-vf-terracotta btn-sm">
+                Contact Horticultural Desk <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <!-- FAQ Item 1 -->
+            <div class="vf-accordion-item active">
+              <button type="button" class="vf-accordion-trigger" aria-expanded="true">
+                <span>What is the difference between heirloom, open-pollinated, and F1 hybrid seeds?</span>
+                <span class="vf-accordion-icon"><i class="bi bi-chevron-down"></i></span>
+              </button>
+              <div class="vf-accordion-body">
+                <div class="vf-accordion-content">
+                  All of our seeds are <strong>100% open-pollinated (OP)</strong>, meaning they are pollinated naturally by bees, wind, or self-pollination and breed true-to-type when you save their seeds. <strong>Heirlooms</strong> are open-pollinated varieties with a documented heritage of 50 to 150+ years. Unlike commercial F1 hybrids, our seeds never revert to sterile or unpredictable traits in the second generation.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="vf-accordion-item">
+              <button type="button" class="vf-accordion-trigger" aria-expanded="false">
+                <span>How long do Verdant &amp; Forge seeds stay viable in storage?</span>
+                <span class="vf-accordion-icon"><i class="bi bi-chevron-down"></i></span>
+              </button>
+              <div class="vf-accordion-body">
+                <div class="vf-accordion-content">
+                  Because we dry our seeds to optimal moisture equilibrium and seal them in foil-lined apothecary pouches, brassica, tomato, and squash seeds retain 85%+ germination for <strong>4 to 6 years</strong> when kept in a cool, dark closet (below 60°F). Allium and parsnip seeds are best sown within 1 to 2 years.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="vf-accordion-item">
+              <button type="button" class="vf-accordion-trigger" aria-expanded="false">
+                <span>Why do you forge tools from high-carbon steel instead of stainless steel?</span>
+                <span class="vf-accordion-icon"><i class="bi bi-chevron-down"></i></span>
+              </button>
+              <div class="vf-accordion-body">
+                <div class="vf-accordion-content">
+                  High-carbon tool steels (like Japanese S55C and SK-5) can be heat-treated to a Rockwell hardness of HRC 58–60. This allows our Hori-Hori knives, hoes, and secateurs to take a razor-sharp edge that slices cleanly through fibrous roots and woody stems without bruising plant tissue, and can be re-honed in seconds with a pocket whetstone.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="vf-accordion-item">
+              <button type="button" class="vf-accordion-trigger" aria-expanded="false">
+                <span>What does your Germination &amp; 25-Year Forged Tool Guarantee cover?</span>
+                <span class="vf-accordion-icon"><i class="bi bi-chevron-down"></i></span>
+              </button>
+              <div class="vf-accordion-body">
+                <div class="vf-accordion-content">
+                  If any seed packet fails to achieve its stated germination rate under recommended soil temperatures, we replace the packet or refund you immediately. For our forged tools, if a blade, tang, weld, or rivet ever cracks or bends under normal gardening use within 25 years, our smithy repairs or replaces it free of charge.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 5 -->
+            <div class="vf-accordion-item">
+              <button type="button" class="vf-accordion-trigger" aria-expanded="false">
+                <span>Do you ship bulk seed lots to market farms, schools, and community gardens?</span>
+                <span class="vf-accordion-icon"><i class="bi bi-chevron-down"></i></span>
+              </button>
+              <div class="vf-accordion-body">
+                <div class="vf-accordion-content">
+                  Yes! We offer bulk weight pricing for CSA farms and a 25% educational grant discount for accredited school gardens and non-profit urban agriculture programs. Reach out via our Contact page with your plot details.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PROFESSIONAL FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a href="index.html" class="brand-link mb-3">
+            <span class="brand-mark"><i class="bi bi-flower1"></i></span>
+            <span class="brand-text-wrap">
+              <span class="brand-name text-white">Verdant &amp; Forge</span>
+              <span class="brand-tagline">Seeds &amp; Garden Tools</span>
+            </span>
+          </a>
+          <p class="small mb-4">
+            Dedicated to preserving open-pollinated heirloom vegetable biodiversity and equipping thoughtful growers with lifetime hand-forged botanical tools.
+          </p>
+          <div class="social-links">
+            <a href="contact.html" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="contact.html" class="social-icon-btn" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+            <a href="contact.html" class="social-icon-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="contact.html" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5 class="h6 text-uppercase mb-3" style="letter-spacing: 0.1em;">Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Seeds &amp; Tools</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="resources.html">Grower's Guide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h5 class="h6 text-uppercase mb-3" style="letter-spacing: 0.1em;">Seed &amp; Tool Vault</h5>
+          <ul class="footer-links">
+            <li><a href="products.html">Heirloom Tomatoes &amp; Peppers</a></li>
+            <li><a href="products.html">Cold-Hardy Roots &amp; Greens</a></li>
+            <li><a href="products.html">Culinary &amp; Medicinal Herbs</a></li>
+            <li><a href="products.html">Japanese Carbon Steel Tools</a></li>
+            <li><a href="collections.html">Raised Bed Starter Kits</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h5 class="h6 text-uppercase mb-3" style="letter-spacing: 0.1em;">Seed House &amp; Forge</h5>
+          <ul class="footer-links">
+            <li><i class="bi bi-geo-alt text-warning"></i> [1420 Heritage Meadow Lane, Trial Grounds]</li>
+            <li><i class="bi bi-telephone text-warning"></i> [+1 (800) 555-0194]</li>
+            <li><i class="bi bi-envelope text-warning"></i> [growers@verdantandforge.example]</li>
+            <li><i class="bi bi-clock text-warning"></i> Mon – Sat: 8:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div>&copy; 2026 Verdant &amp; Forge Seed House &amp; Toolworks. All Rights Reserved.</div>
+        <div class="d-flex gap-3">
+          <a href="resources.html" class="text-decoration-none text-reset">Organic Non-GMO Pledge</a>
+          <span>&bull;</span>
+          <a href="resources.html" class="text-decoration-none text-reset">Germination Guarantee</a>
+          <span>&bull;</span>
+          <a href="contact.html" class="text-decoration-none text-reset">Wholesale &amp; CSA Enquiries</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Main Application JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

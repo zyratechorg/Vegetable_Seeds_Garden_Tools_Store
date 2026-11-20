@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home 2 — Homestead &amp; Market Grower Edition | Verdant &amp; Forge</title>
+  <meta name="description"
+    content="Explore the Homestead & Market Grower edition of Verdant & Forge: raised-bed botanical architecture, Japanese & Sheffield forged steel toolsmithing, and rare heirloom seed vaults.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="shortcut icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER & STICKY NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container">
+      <div class="navbar-inner">
+        <a href="index.html" class="brand-link" aria-label="Verdant & Forge Home">
+          <span class="brand-mark"><i class="bi bi-flower1"></i></span>
+          <span class="brand-text-wrap">
+            <span class="brand-name">Verdant &amp; Forge</span>
+            <span class="brand-tagline">Seeds &amp; Garden Tools</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="desktop-nav">
+            <li><a href="index.html" class="nav-link-item">Home</a></li>
+            <li><a href="home2.html" class="nav-link-item active">Home 2</a></li>
+            <li><a href="about.html" class="nav-link-item">About</a></li>
+            <li><a href="products.html" class="nav-link-item">Seeds &amp; Tools</a></li>
+            <li><a href="collections.html" class="nav-link-item">Collections</a></li>
+            <li><a href="resources.html" class="nav-link-item">Grower's Guide</a></li>
+            <li><a href="contact.html" class="nav-link-item">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="rtl-toggle-btn" aria-label="Toggle Right-to-Left Layout">
+            <i class="bi bi-arrow-left-right"></i> <span>RTL</span>
+          </button>
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle Light/Dark Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <a href="products.html" class="btn-vf btn-vf-terracotta header-cta-btn">
+            <i class="bi bi-basket2-fill"></i> Shop Catalog
+          </a>
+          <button type="button" class="mobile-menu-toggle" id="mobileMenuOpen" aria-label="Open Navigation Menu"
+            aria-expanded="false">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Drawer (Hamburger aligned right) -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+  <aside class="mobile-nav-panel" id="mobileNavPanel" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-link">
+          <span class="brand-mark"><i class="bi bi-flower1"></i></span>
+          <span class="brand-text-wrap">
+            <span class="brand-name">Verdant &amp; Forge</span>
+            <span class="brand-tagline">Seeds &amp; Garden Tools</span>
+          </span>
+        </a>
+        <button type="button" class="mobile-close-btn" id="mobileMenuClose" aria-label="Close Navigation Menu">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+      <ul class="mobile-nav-links">
+        <li><a href="index.html">Home <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="home2.html" class="active">Home 2 (Homestead Edition) <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="about.html">About Our Seed House <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="products.html">Seeds &amp; Tools Catalog <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="collections.html">Seasonal Collections <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="resources.html">Grower's Guide &amp; FAQ <i class="bi bi-arrow-right-short"></i></a></li>
+        <li><a href="contact.html">Contact &amp; Consult <i class="bi bi-arrow-right-short"></i></a></li>
+      </ul>
+    </div>
+    <div class="pt-3 border-top">
+      <div class="mobile-drawer-toggles">
+        <span class="mobile-drawer-toggles-label">Preferences</span>
+        <div class="mobile-drawer-toggles-actions">
+          <button type="button" class="rtl-toggle-btn" aria-label="Toggle Right-to-Left Layout">
+            <i class="bi bi-arrow-left-right"></i> <span>RTL</span>
+          </button>
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle Light/Dark Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+        </div>
+      </div>
+      <a href="products.html" class="btn-vf btn-vf-terracotta w-100 mb-2">
+        <i class="bi bi-basket2-fill"></i> Browse 2026 Seed Vault
+      </a>
+      <a href="contact.html" class="btn-vf btn-vf-outline w-100">
+        <i class="bi bi-chat-dots"></i> Ask Our Master Botanist
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= SECTION 01: EDITORIAL SPLIT & COLLAGE HERO ================= -->
+    <section class="hero-home2">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="eyebrow">
+              <i class="bi bi-compass-fill"></i> Homestead &amp; Market Grower Edition
+            </span>
+            <h1 class="h1-display mb-3">Precision Tools &amp; Heritage Genetics for High-Yield Plots.</h1>
+            <p class="mb-4">
+              Engineered for serious kitchen gardeners, urban homesteads, and bio-intensive market beds. Combine our
+              96.4% viability open-pollinated seed lines with hand-balanced Japanese and Sheffield carbon-steel tools.
+            </p>
+            <div class="d-flex flex-wrap gap-3 hero-btn-group mb-4">
+              <a href="products.html" class="btn-vf btn-vf-primary">
+                Browse Seed &amp; Tool Vault <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="collections.html" class="btn-vf btn-vf-outline">
+                <i class="bi bi-boxes"></i> Explore Raised-Bed Kits
+              </a>
+            </div>
+
+            <!-- Perfectly aligned 3-column mini metric strip -->
+            <div class="row g-3 pt-3 border-top">
+              <div class="col-4">
+                <strong class="d-block fs-4" style="font-family: var(--font-heading); color: var(--vf-primary);">380+</strong>
+                <span class="small text-muted">Heirloom Cultivars</span>
+              </div>
+              <div class="col-4">
+                <strong class="d-block fs-4" style="font-family: var(--font-heading); color: var(--vf-primary);">HRC 58</strong>
+                <span class="small text-muted">Tempered Carbon Steel</span>
+              </div>
+              <div class="col-4">
+                <strong class="d-block fs-4" style="font-family: var(--font-heading); color: var(--vf-primary);">41°F</strong>
+                <span class="small text-muted">Climate-Vaulted Seed</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="h2-collage-grid">
+              <div class="h2-collage-main">
+                <img
+                  src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=1000&q=85"
+                  alt="Basket of heirloom harvest tomatoes and garden harvest">
+                <div class="h2-overlay-caption">
+                  <span class="badge bg-warning text-dark mb-1">2026 Trial Winner</span>
+                  <h2 class="h5 text-white mb-0">High-Brix Heirloom Nightshades</h2>
+                  <small class="text-white-50">Tested across Zones 4–9 for crack resistance &amp; flavor</small>
+                </div>
+              </div>
+              <div class="h2-collage-side">
+                <div class="h2-collage-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1617576683096-00fc8eecb3af?auto=format&fit=crop&w=700&q=85"
+                    alt="Hand-forged carbon steel Hori-Hori soil knife">
+                  <div class="h2-overlay-caption">
+                    <strong class="d-block small text-warning">Sanjo Forge</strong>
+                    <span class="small text-white">Full-Tang S55C Blades</span>
+                  </div>
+                </div>
+                <div class="h2-collage-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=85"
+                    alt="Organic seedlings thriving in soil blocks">
+                  <div class="h2-overlay-caption">
+                    <strong class="d-block small text-warning">Zero Plastic Shock</strong>
+                    <span class="small text-white">Stainless Soil Blockers</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 02: THE 4-PILLAR BIO-INTENSIVE BED ARCHITECTURE ================= -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="row align-items-end justify-content-between mb-5 reveal">
+          <div class="col-lg-7">
+            <span class="eyebrow"><i class="bi bi-grid-3x3-gap-fill"></i> Bio-Intensive Plot System</span>
+            <h2 class="section-title mb-0">Four Pillars of a High-Yield Kitchen Garden</h2>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+            <a href="resources.html" class="btn-vf btn-vf-outline">
+              Read Full Grower's Guide <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4 align-items-stretch reveal">
+          <div class="col-md-6 col-lg-3">
+            <div class="blueprint-step-card">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="step-index-badge">01</span>
+                  <span class="spec-pill">Soil Prep</span>
+                </div>
+                <h3 class="h5">Deep Loam Broadforking</h3>
+                <p class="small mb-3">
+                  Aerate compacted subsoil to 14 inches without inverting microbial horizons or bringing dormant weed seeds to the surface.
+                </p>
+              </div>
+              <a href="products.html" class="small fw-bold text-decoration-none" style="color: var(--vf-secondary);">
+                Explore Digging Forks <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="blueprint-step-card">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="step-index-badge">02</span>
+                  <span class="spec-pill">Propagation</span>
+                </div>
+                <h3 class="h5">Air-Pruned Soil Blocking</h3>
+                <p class="small mb-3">
+                  Start heirloom seeds in compressed 2-inch peat-free cubes so taproots air-prune naturally and establish 35% faster upon transplanting.
+                </p>
+              </div>
+              <a href="products.html" class="small fw-bold text-decoration-none" style="color: var(--vf-secondary);">
+                Shop Soil Blockers <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="blueprint-step-card">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="step-index-badge">03</span>
+                  <span class="spec-pill">Poly-Culture</span>
+                </div>
+                <h3 class="h5">Companion Guild Pairing</h3>
+                <p class="small mb-3">
+                  Interplant deep-rooted Cherokee tomatoes with aromatic Genovese basil, borage, and French marigolds to maximize canopy light and deter pests.
+                </p>
+              </div>
+              <a href="collections.html" class="small fw-bold text-decoration-none" style="color: var(--vf-secondary);">
+                View Companion Vaults <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="blueprint-step-card">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="step-index-badge">04</span>
+                  <span class="spec-pill">Stewardship</span>
+                </div>
+                <h3 class="h5">True-to-Type Seed Saving</h3>
+                <p class="small mb-3">
+                  Harvest seeds from your earliest, most vigorous plants to acclimatize genetics specifically to your microclimate year after year.
+                </p>
+              </div>
+              <a href="collections.html" class="small fw-bold text-decoration-none" style="color: var(--vf-secondary);">
+                See Seed Saver Kit <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 03: RARE ARK-OF-TASTE HEIRLOOM SEED SPOTLIGHT ================= -->
+    <section class="section-padding bg-alt">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 700px;">
+          <span class="eyebrow"><i class="bi bi-award-fill"></i> Small-Batch Seed Releases</span>
+          <h2 class="section-title">2026 Heritage &amp; Culinary Seed Spotlight</h2>
+          <p>Rare regional cultivars preserved by our partner family farms and packed in moisture-barrier foil envelopes.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch reveal">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="vf-card">
+              <div class="vf-card-img-wrap">
+                <span class="card-badge badge-terracotta">1887 Basilicata</span>
+                <img
+                  src="https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=800&q=85"
+                  alt="Jimmy Nardello Sweet Italian Frying Peppers">
+              </div>
+              <div class="vf-card-body">
+                <div class="meta-specs">
+                  <span class="spec-pill">76 Days</span>
+                  <span class="spec-pill">60 Seeds</span>
+                </div>
+                <h3 class="h5">Jimmy Nardello Frying Pepper</h3>
+                <p class="small flex-grow-1">
+                  Ultra-sweet ruby horn peppers that blister in seconds in olive oil and dry effortlessly on kitchen ristras.
+                </p>
+                <div class="d-flex align-items-center justify-content-between pt-3 border-top mt-2">
+                  <span class="price-tag">$5.25</span>
+                  <a href="products.html" class="btn-vf btn-vf-primary btn-sm">Shop Seed</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="vf-card">
+              <div class="vf-card-img-wrap">
+                <span class="card-badge badge-terracotta">1840 Venetian</span>
+                <img
+                  src="https://images.unsplash.com/photo-1593105544559-ecb03bf76f82?auto=format&fit=crop&w=800&q=85"
+                  alt="Chioggia Bassano Candy-Stripe Heirloom Beets">
+              </div>
+              <div class="vf-card-body">
+                <div class="meta-specs">
+                  <span class="spec-pill">54 Days</span>
+                  <span class="spec-pill">250 Seeds</span>
+                </div>
+                <h3 class="h5">Chioggia Candy-Stripe Beet</h3>
+                <p class="small flex-grow-1">
+                  Crisp scarlet-and-cream bullseye flesh with tender, sweet emerald tops that can be harvested in 30 days.
+                </p>
+                <div class="d-flex align-items-center justify-content-between pt-3 border-top mt-2">
+                  <span class="price-tag">$4.75</span>
+                  <a href="products.html" class="btn-vf btn-vf-primary btn-sm">Shop Seed</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="vf-card">
+              <div class="vf-card-img-wrap">
+                <span class="card-badge badge-terracotta">Roman Fluted</span>
+                <img
+                  src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=85"
+                  alt="Costata Romanesco Ribbed Zucchini Squash">
+              </div>
+              <div class="vf-card-body">
+                <div class="meta-specs">
+                  <span class="spec-pill">55 Days</span>
+                  <span class="spec-pill">45 Seeds</span>
+                </div>
+                <h3 class="h5">Costata Romanesco Squash</h3>
+                <p class="small flex-grow-1">
+                  Nutty, dense ribbed courgette renowned for never turning spongy and yielding dozens of large blossoms.
+                </p>
+                <div class="d-flex align-items-center justify-content-between pt-3 border-top mt-2">
+                  <span class="price-tag">$4.95</span>
+                  <a href="products.html" class="btn-vf btn-vf-primary btn-sm">Shop Seed</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="vf-card">
+              <div class="vf-card-img-wrap">
+                <span class="card-badge badge-gold">Ligurian Strain</span>
+                <img
+                  src="https://images.unsplash.com/photo-1618375569909-3c8616cf7733?auto=format&fit=crop&w=800&q=85"
+                  alt="Genovese Classico Culinary Sweet Basil">
+              </div>
+              <div class="vf-card-body">
+                <div class="meta-specs">
+                  <span class="spec-pill">62 Days</span>
+                  <span class="spec-pill">500 Seeds</span>
+                </div>
+                <h3 class="h5">Genovese Classico Basil</h3>
+                <p class="small flex-grow-1">
+                  Intensely fragrant dome-leafed basil bred for traditional mortar-and-pestle pesto and tomato interplanting.
+                </p>
+                <div class="d-flex align-items-center justify-content-between pt-3 border-top mt-2">
+                  <span class="price-tag">$4.25</span>
+                  <a href="products.html" class="btn-vf btn-vf-primary btn-sm">Shop Seed</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 04: THE BLACKSMITH'S BENCH — METALLURGY & FORGED HARDWARE ================= -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="editorial-split reveal">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-5">
+              <img
+                src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1000&q=85"
+                alt="Hand-forged carbon steel garden trowels, secateurs, and ash handles on wooden bench"
+                class="editorial-img h-100">
+            </div>
+            <div class="col-lg-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+              <span class="eyebrow"><i class="bi bi-hammer"></i> Anatomy of a Lifetime Garden Tool</span>
+              <h2 class="section-title mb-3">Why We Forge S55C &amp; SK-5 Carbon Steel Over Stamped Sheet Metal.</h2>
+              <p class="mb-4">
+                Every tool in our smithy is drop-forged from solid bar stock, differentially oil-quenched, and hafted to straight-grain European ash or Japanese white oak. Here is how our hardware compares in the field:
+              </p>
+
+              <div class="row g-3 mb-4">
+                <div class="col-sm-6">
+                  <div class="p-3 rounded-3 border h-100" style="background: var(--vf-bg);">
+                    <div class="d-flex align-items-center gap-2 mb-1">
+                      <i class="bi bi-shield-fill-check text-success"></i>
+                      <h3 class="h6 mb-0">Full-Tang Swan-Neck Socket</h3>
+                    </div>
+                    <p class="small mb-0">Tested to 185 lbs of prying leverage in dense clay and stony beds without flex or weld fatigue.</p>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="p-3 rounded-3 border h-100" style="background: var(--vf-bg);">
+                    <div class="d-flex align-items-center gap-2 mb-1">
+                      <i class="bi bi-lightning-charge-fill text-warning"></i>
+                      <h3 class="h6 mb-0">Surgical Bevel Geometry</h3>
+                    </div>
+                    <p class="small mb-0">Hand-honed 22° edge severs fibrous roots and woody canes cleanly, preventing fungal entry wounds.</p>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="p-3 rounded-3 border h-100" style="background: var(--vf-bg);">
+                    <div class="d-flex align-items-center gap-2 mb-1">
+                      <i class="bi bi-droplet-half text-success"></i>
+                      <h3 class="h6 mb-0">Boiled Linseed Ash Timber</h3>
+                    </div>
+                    <p class="small mb-0">Impervious to rain swelling while staying warm in cold spring hands and preventing palm blisters.</p>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="p-3 rounded-3 border h-100" style="background: var(--vf-bg);">
+                    <div class="d-flex align-items-center gap-2 mb-1">
+                      <i class="bi bi-arrow-repeat text-warning"></i>
+                      <h3 class="h6 mb-0">Free Winter Re-Honing</h3>
+                    </div>
+                    <p class="small mb-0">Ship your tools back to our barn every off-season for complimentary sharpening and oil conditioning.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap gap-3">
+                <a href="products.html" class="btn-vf btn-vf-terracotta">
+                  Shop Forged Hardware <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="collections.html" class="btn-vf btn-vf-outline">
+                  Inspect 5-Piece Waxed Canvas Roll
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 05: RAISED-BED COMPANION PAIRING MATRIX ================= -->
+    <section class="section-padding bg-alt">
+      <div class="container">
+        <div class="row align-items-end justify-content-between mb-5 reveal">
+          <div class="col-lg-7">
+            <span class="eyebrow"><i class="bi bi-diagram-2-fill"></i> Ready-to-Sow Bed Blueprints</span>
+            <h2 class="section-title mb-0">Pre-Planned 4x8 Raised-Bed Guilds</h2>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+            <a href="collections.html" class="btn-vf btn-vf-primary">
+              View All Seasonal Collections <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4 align-items-stretch reveal">
+          <!-- Guild 1 -->
+          <div class="col-lg-4">
+            <div class="vf-card p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning text-dark">Summer Sun Bed</span>
+                <span class="fw-bold small" style="color: var(--vf-primary);">Zones 4–10 &bull; 32 Sq Ft</span>
+              </div>
+              <h3 class="h4">The Neapolitan Sauce &amp; Salad Guild</h3>
+              <p class="small">
+                Tall indeterminate tomatoes trained up a single stake canopy while heat-loving herbs and quick radishes utilize the shaded soil floor.
+              </p>
+              <div class="p-3 rounded-3 border mb-4 flex-grow-1" style="background: var(--vf-bg);">
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Canopy Layer:</strong></span>
+                  <span>4x Cherokee Purple &amp; San Marzano</span>
+                </div>
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Mid-Story Ally:</strong></span>
+                  <span>6x Genovese Basil &amp; 4x Jimmy Nardello</span>
+                </div>
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Border Shield:</strong></span>
+                  <span>French Marigold &amp; Crimson Borage</span>
+                </div>
+                <div class="d-flex justify-content-between small pt-1">
+                  <span><strong>Recommended Tool:</strong></span>
+                  <span>Sanju Bypass Secateurs + Hori-Hori</span>
+                </div>
+              </div>
+              <a href="collections.html" class="btn-vf btn-vf-outline w-100">
+                Get Complete Guild Bundle ($68)
+              </a>
+            </div>
+          </div>
+
+          <!-- Guild 2 -->
+          <div class="col-lg-4">
+            <div class="vf-card p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-success">Autumn &amp; Winter Bed</span>
+                <span class="fw-bold small" style="color: var(--vf-primary);">Hardy to 12°F &bull; 32 Sq Ft</span>
+              </div>
+              <h3 class="h4">The Frost-Sweetened Root &amp; Kale Guild</h3>
+              <p class="small">
+                Designed for late-summer sowing and winter cold-frame harvesting as freezing nights convert plant starches into rich sugars.
+              </p>
+              <div class="p-3 rounded-3 border mb-4 flex-grow-1" style="background: var(--vf-bg);">
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Canopy Layer:</strong></span>
+                  <span>6x Lacinato Nero di Toscana Kale</span>
+                </div>
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Root Horizon:</strong></span>
+                  <span>Harlequin Carrots &amp; Chioggia Beets</span>
+                </div>
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Ground Carpet:</strong></span>
+                  <span>Verte de Cambrai Mâche &amp; Spinach</span>
+                </div>
+                <div class="d-flex justify-content-between small pt-1">
+                  <span><strong>Recommended Tool:</strong></span>
+                  <span>Sheffield Narrow Trowel + Dibber</span>
+                </div>
+              </div>
+              <a href="collections.html" class="btn-vf btn-vf-outline w-100">
+                Get Four-Season Chest ($74)
+              </a>
+            </div>
+          </div>
+
+          <!-- Guild 3 -->
+          <div class="col-lg-4">
+            <div class="vf-card p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-dark">Patio &amp; Balcony</span>
+                <span class="fw-bold small" style="color: var(--vf-primary);">5-Gal Pots &bull; Compact</span>
+              </div>
+              <h3 class="h4">The Culinary Courtyard Container Guild</h3>
+              <p class="small">
+                High-density dwarf and bush varieties bred for terracotta planters and urban rooftop troughs without sprawling tendrils.
+              </p>
+              <div class="p-3 rounded-3 border mb-4 flex-grow-1" style="background: var(--vf-bg);">
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Centerpiece Pot:</strong></span>
+                  <span>Dwarf Bush Tomato &amp; Bush Zucchini</span>
+                </div>
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Trough Planter:</strong></span>
+                  <span>Little Gem Lettuce &amp; Thumbelina Carrot</span>
+                </div>
+                <div class="d-flex justify-content-between small py-1 border-bottom">
+                  <span><strong>Trailing Edge:</strong></span>
+                  <span>Edible Nasturtium &amp; English Thyme</span>
+                </div>
+                <div class="d-flex justify-content-between small pt-1">
+                  <span><strong>Recommended Tool:</strong></span>
+                  <span>Cotswold 4.5L Brass-Rose Watering Can</span>
+                </div>
+              </div>
+              <a href="collections.html" class="btn-vf btn-vf-outline w-100">
+                Get Patio Ensemble ($86)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 06: BESPOKE CROP CONSULTATION & SEED STEWARDSHIP CTA ================= -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="p-4 p-md-5 rounded-4 text-white reveal"
+          style="background: linear-gradient(120deg, #173520 0%, #244F31 55%, #132A1A 100%); box-shadow: 0 24px 60px rgba(23, 53, 32, 0.25);">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <span class="eyebrow eyebrow-light"><i class="bi bi-patch-check-fill"></i> Custom Grower Manifest</span>
+              <h2 class="text-white mb-3">Let Our Agronomists Design Your 2026 Sowing Schedule.</h2>
+              <p class="text-white-50 mb-4">
+                Whether you tend two cedar raised beds or a two-acre CSA market farm, our botanical desk will match seed quantities, succession dates, and hand-forged tools to your exact frost zone.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="contact.html" class="btn-vf btn-vf-terracotta">
+                  Request Free Plot Consultation <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="products.html" class="btn-vf btn-vf-light">
+                  Explore Full Catalog
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="p-4 rounded-4 border border-light border-opacity-25"
+                style="background: rgba(13, 26, 16, 0.65); backdrop-filter: blur(10px);">
+                <h3 class="h5 text-white mb-2"><i class="bi bi-envelope-paper-heart text-warning me-2"></i>Join the Monthly Sowing Dispatch</h3>
+                <p class="small text-white-50 mb-3">
+                  Get frost-date reminders, soil temperature alerts, and small-batch blacksmith tool releases delivered on the 1st of every month.
+                </p>
+                <form class="vf-newsletter-form" novalidate>
+                  <div class="d-flex flex-column gap-2">
+                    <label for="home2NewsletterEmail" class="visually-hidden">Email Address</label>
+                    <input type="email" id="home2NewsletterEmail" class="vf-form-control"
+                      placeholder="Enter your grower email address..." required>
+                    <button type="submit" class="btn-vf btn-vf-terracotta w-100">
+                      Subscribe to Almanac <i class="bi bi-send-fill"></i>
+                    </button>
+                  </div>
+                  <div class="newsletter-feedback small mt-2" style="display:none;"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PROFESSIONAL FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a href="index.html" class="brand-link mb-3">
+            <span class="brand-mark"><i class="bi bi-flower1"></i></span>
+            <span class="brand-text-wrap">
+              <span class="brand-name text-white">Verdant &amp; Forge</span>
+              <span class="brand-tagline">Seeds &amp; Garden Tools</span>
+            </span>
+          </a>
+          <p class="small mb-4">
+            Dedicated to preserving open-pollinated heirloom vegetable biodiversity and equipping thoughtful growers with lifetime hand-forged botanical tools.
+          </p>
+          <div class="social-links">
+            <a href="contact.html" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="contact.html" class="social-icon-btn" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+            <a href="contact.html" class="social-icon-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="contact.html" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5 class="h6 text-uppercase mb-3" style="letter-spacing: 0.1em;">Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Seeds &amp; Tools</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="resources.html">Grower's Guide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h5 class="h6 text-uppercase mb-3" style="letter-spacing: 0.1em;">Seed &amp; Tool Vault</h5>
+          <ul class="footer-links">
+            <li><a href="products.html">Heirloom Tomatoes &amp; Peppers</a></li>
+            <li><a href="products.html">Cold-Hardy Roots &amp; Greens</a></li>
+            <li><a href="products.html">Culinary &amp; Medicinal Herbs</a></li>
+            <li><a href="products.html">Japanese Carbon Steel Tools</a></li>
+            <li><a href="collections.html">Raised Bed Starter Kits</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h5 class="h6 text-uppercase mb-3" style="letter-spacing: 0.1em;">Seed House &amp; Forge</h5>
+          <ul class="footer-links">
+            <li><i class="bi bi-geo-alt text-warning"></i> [1420 Heritage Meadow Lane, Trial Grounds]</li>
+            <li><i class="bi bi-telephone text-warning"></i> [+1 (800) 555-0194]</li>
+            <li><i class="bi bi-envelope text-warning"></i> [growers@verdantandforge.example]</li>
+            <li><i class="bi bi-clock text-warning"></i> Mon – Sat: 8:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div>&copy; 2026 Verdant &amp; Forge Seed House &amp; Toolworks. All Rights Reserved.</div>
+        <div class="d-flex gap-3">
+          <a href="resources.html" class="text-decoration-none text-reset">Organic Non-GMO Pledge</a>
+          <span>&bull;</span>
+          <a href="resources.html" class="text-decoration-none text-reset">Germination Guarantee</a>
+          <span>&bull;</span>
+          <a href="contact.html" class="text-decoration-none text-reset">Wholesale &amp; CSA Enquiries</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Main Application JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

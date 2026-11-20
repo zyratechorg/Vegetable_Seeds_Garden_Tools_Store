@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Verdant & Forge">
+  <rect width="64" height="64" rx="16" fill="#1F4329"/>
+  <g transform="translate(32,32)">
+    <circle cx="0" cy="0" r="7" fill="none" stroke="#D9A05B" stroke-width="2.6"/>
+    <circle cx="0" cy="0" r="2.5" fill="#D9A05B"/>
+    <path d="M0 -8 C-4 -14 -4 -21 0 -23 C4 -21 4 -14 0 -8 Z" fill="none" stroke="#D9A05B" stroke-width="2.4"/>
+    <path d="M0 8 C-4 14 -4 21 0 23 C4 21 4 14 0 8 Z" fill="none" stroke="#D9A05B" stroke-width="2.4"/>
+    <path d="M-8 0 C-14 -4 -21 -4 -23 0 C-21 4 -14 4 -8 0 Z" fill="none" stroke="#D9A05B" stroke-width="2.4"/>
+    <path d="M8 0 C14 -4 21 -4 23 0 C21 4 14 4 8 0 Z" fill="none" stroke="#D9A05B" stroke-width="2.4"/>
+    <path d="M-5.6 -5.6 C-12 -8.5 -17 -13.5 -16.5 -16.5 C-13.5 -17 -8.5 -12 -5.6 -5.6 Z" fill="none" stroke="#D9A05B" stroke-width="2.2"/>
+    <path d="M5.6 -5.6 C12 -8.5 17 -13.5 16.5 -16.5 C13.5 -17 8.5 -12 5.6 -5.6 Z" fill="none" stroke="#D9A05B" stroke-width="2.2"/>
+    <path d="M-5.6 5.6 C-12 8.5 -17 13.5 -16.5 16.5 C-13.5 17 -8.5 12 -5.6 5.6 Z" fill="none" stroke="#D9A05B" stroke-width="2.2"/>
+    <path d="M5.6 5.6 C12 8.5 17 13.5 16.5 16.5 C13.5 17 8.5 12 5.6 5.6 Z" fill="none" stroke="#D9A05B" stroke-width="2.2"/>
+  </g>
+</svg>
