@@ -243,4 +243,38 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  /* ------------------------------------------------------------------------
+     8. FLOATING TOP / BOTTOM SCROLL BUTTON (VISIBLE IN ALL SECTIONS)
+     ------------------------------------------------------------------------ */
+  let scrollBtn = document.getElementById('vfScrollTopBtn');
+  if (!scrollBtn) {
+    scrollBtn = document.createElement('button');
+    scrollBtn.type = 'button';
+    scrollBtn.id = 'vfScrollTopBtn';
+    scrollBtn.className = 'scroll-top-btn';
+    scrollBtn.setAttribute('aria-label', 'Scroll to Top or Bottom');
+    scrollBtn.innerHTML = '<i class="bi bi-arrow-down" aria-hidden="true"></i>';
+    document.body.appendChild(scrollBtn);
+  }
+
+  const updateScrollBtnIcon = () => {
+    const isPastTop = window.scrollY > 220;
+    scrollBtn.innerHTML = isPastTop
+      ? '<i class="bi bi-arrow-up" aria-hidden="true"></i>'
+      : '<i class="bi bi-arrow-down" aria-hidden="true"></i>';
+    scrollBtn.setAttribute('aria-label', isPastTop ? 'Back to Top' : 'Scroll to Bottom');
+    scrollBtn.setAttribute('title', isPastTop ? 'Back to Top' : 'Scroll to Bottom');
+  };
+
+  window.addEventListener('scroll', updateScrollBtnIcon, { passive: true });
+  updateScrollBtnIcon();
+
+  scrollBtn.addEventListener('click', () => {
+    if (window.scrollY > 220) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+    }
+  });
 });
